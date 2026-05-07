@@ -1,444 +1,276 @@
 <!DOCTYPE html>
-<html lang="hr">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Mateo</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.5.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mateo Bertić | Full-Stack & AI Automation Developer</title>
+  <meta name="description" content="Mateo Bertić builds public web interfaces, automation workflows, and proof-safe AI systems for business operations.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://markobrr.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mateo Bertić | Full-Stack & AI Automation Developer">
+  <meta property="og:description" content="Public portfolio for Mateo Bertić, focused on full-stack web work, AI automation, and operational systems.">
+  <meta property="og:url" content="https://markobrr.github.io/">
+  <meta property="og:site_name" content="Mateo Bertić Portfolio">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mateo Bertić | Full-Stack & AI Automation Developer">
+  <meta name="twitter:description" content="Full-stack web work, AI automation, and operational systems by Mateo Bertić.">
+  <meta name="theme-color" content="#0f6b63">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://markobrr.github.io/#mateo",
+        "name": "Mateo Bertić",
+        "alternateName": "Markobrr",
+        "url": "https://markobrr.github.io/",
+        "jobTitle": "Full-Stack Developer and AI Automation Engineer",
+        "sameAs": [
+          "https://github.com/Markobrr",
+          "https://www.linkedin.com/in/mateo-berti%C4%87-127b2b1a2/"
+        ],
+        "knowsAbout": [
+          "Full-stack web development",
+          "AI automation",
+          "Business workflow systems",
+          "Frontend accessibility",
+          "Operational dashboards"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "AIS tech",
+          "url": "https://ais-tech.ai/"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://markobrr.github.io/#website",
+        "name": "Mateo Bertić Portfolio",
+        "url": "https://markobrr.github.io/",
+        "publisher": {
+          "@id": "https://markobrr.github.io/#mateo"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <h1>Mateo B</h1>
-                </div>
-                <nav>
-                    <ul>
-                        <li><a href="#home">Početna</a></li>
-                        <li><a href="#projects">Projekti</a></li>
-                        <li><a href="#skills">Vještine</a></li>
-                        <li><a href="#about">O meni</a></li>
-                        <li><a href="#contact">Kontakt</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </div>
-    </header>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Dobrodošli na moj portfolio</h1>
-                <p>Web developer s fokusom na HTML, CSS i JavaScript</p>
-                <a href="#projects" class="btn">Pogledajte moje projekte</a>
-            </div>
+  <header class="site-header" data-header>
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Mateo Bertić home">
+        <span class="brand-mark" aria-hidden="true">MB</span>
+        <span>
+          <strong>Mateo Bertić</strong>
+          <small>Markobrr</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <ul class="nav-links" id="site-nav" data-nav-links>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Full-stack developer / AI automation engineer</p>
+        <h1 id="hero-title">I build clean web systems and automation flows that make business work easier to run.</h1>
+        <p class="hero-lead">My current work is focused on public UX, internal command centers, source-of-truth workflows, and AI-assisted operations with privacy-safe evidence.</p>
+        <div class="hero-actions" aria-label="Primary links">
+          <a class="button button-primary" href="#work">View selected work</a>
+          <a class="button button-secondary" href="https://github.com/Markobrr" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/mateo-berti%C4%87-127b2b1a2/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
+      </div>
+      <aside class="hero-panel" aria-label="Current focus">
+        <div>
+          <span class="panel-label">Current focus</span>
+          <strong>Public UX + operational automation</strong>
+          <p>Shipping restrained interfaces, workflow guards, and synthetic-demo systems that can be verified before they become public proof.</p>
+        </div>
+        <dl class="focus-grid">
+          <div>
+            <dt>Surface</dt>
+            <dd>Web apps</dd>
+          </div>
+          <div>
+            <dt>Mode</dt>
+            <dd>Build + verify</dd>
+          </div>
+          <div>
+            <dt>Signal</dt>
+            <dd>No fake proof</dd>
+          </div>
+          <div>
+            <dt>Base</dt>
+            <dd>Croatia / remote</dd>
+          </div>
+        </dl>
+      </aside>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Moji projekti</h2>
-            <div class="divider"></div>
+    <section class="section-band" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title">Recent, relevant systems</h2>
+        <p>Root portfolio links point to active public surfaces or clearly labelled internal/demo work. Older experiments stay in the archive below.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card featured">
+          <div class="work-visual ais-visual" aria-hidden="true">
+            <span>AIS</span>
+          </div>
+          <div class="work-body">
+            <span class="tag">Public UX</span>
+            <h3>AIS-tech.ai public interface</h3>
+            <p>Public no-auth website work across visible route hierarchy, mobile behavior, proof-safe service/project cards, and accessibility guards.</p>
+            <a class="text-link" href="https://ais-tech.ai/" target="_blank" rel="noopener noreferrer">Open AIS-tech.ai</a>
+          </div>
+        </article>
 
-            <!-- Sort Controls -->
-            <div class="sort-controls">
-                <span class="sort-label">Sortiraj po:</span>
-                <button class="sort-btn active" data-sort="newest">Najnoviji</button>
-                <button class="sort-btn" data-sort="oldest">Najstariji</button>
-                <button class="sort-btn" data-sort="name-asc">Naziv A-Z</button>
-                <button class="sort-btn" data-sort="name-desc">Naziv Z-A</button>
-            </div>
+        <article class="work-card">
+          <div class="work-visual system-visual" aria-hidden="true">
+            <span>OPS</span>
+          </div>
+          <div class="work-body">
+            <span class="tag amber">Internal systems</span>
+            <h3>Portfolio-AIS command center</h3>
+            <p>Local management/source-of-truth system for repo routing, demo readiness, proof review, and worker result intake.</p>
+            <span class="safe-note">Internal, private-data blocked</span>
+          </div>
+        </article>
 
-            <div class="project-grid">
-                <!-- Project 1 -->
-                <a href="Oblutak/index.html" class="project-card-link" data-date="2023-01" data-name="Ukrasni Oblutak">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <img src="images/oblutak-thumb.jpg" alt="Ukrasni Oblutak">
-                        </div>
-                        <div class="project-info">
-                            <h3>Ukrasni Oblutak</h3>
-                            <p>Web stranica za prodaju ukrasnog oblutka s responzivnim dizajnom.</p>
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>Responsive</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 2 -->
-                <a href="Orahovica/pporahovica.html" class="project-card-link" data-date="2023-03" data-name="PP Orahovica">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <img src="images/orahovica-thumb.jpg" alt="PP Orahovica">
-                        </div>
-                        <div class="project-info">
-                            <h3>PP Orahovica</h3>
-                            <p>Web stranica za PP Orahovica s kontakt formom i responzivnim dizajnom.</p>
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>Responsive</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 3 - Kalkulator -->
-                <a href="Kalkulator/index.html" class="project-card-link" data-date="2023-06" data-name="JavaScript Kalkulator">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <div class="calculator-preview">
-                                <div class="calc-display">123 + 456 = 579</div>
-                                <div class="calc-buttons">
-                                    <div class="calc-row">
-                                        <span>+</span><span>-</span><span>×</span><span>÷</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>JavaScript Kalkulator</h3>
-                            <p>Interaktivni kalkulator s validacijom unosa i matematičkom pozadinom.</p>
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Validacija</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 4 - CRUD Todo App -->
-                <a href="CRUD Todo-App/index.html" class="project-card-link" data-date="2023-09" data-name="CRUD Todo App">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <div class="todo-preview">
-                                <div class="todo-header">
-                                    <div class="todo-title">📝 Todo App</div>
-                                </div>
-                                <div class="todo-content">
-                                    <div class="todo-item">
-                                        <span class="todo-text">Learn JavaScript</span>
-                                        <div class="todo-buttons">
-                                            <span class="btn-complete">✓</span>
-                                            <span class="btn-edit">✏️</span>
-                                            <span class="btn-delete">🗑️</span>
-                                        </div>
-                                    </div>
-                                    <div class="todo-item completed">
-                                        <span class="todo-text">Build Todo App</span>
-                                        <div class="todo-buttons">
-                                            <span class="btn-undo">↶</span>
-                                            <span class="btn-edit">✏️</span>
-                                            <span class="btn-delete">🗑️</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>CRUD Todo App</h3>
-                            <p>Funkcionalna todo aplikacija s CRUD operacijama, sample taskovima i sessionStorage.</p>
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>CRUD</span>
-                                <span>Storage</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 5 - PWA App -->
-                <a href="Pwa app/index.html" class="project-card-link" data-date="2023-11" data-name="Progressive Web App">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <div class="pwa-preview">
-                                <div class="pwa-header">
-                                    <div class="pwa-title">Simple PWA</div>
-                                    <div class="pwa-install">📱</div>
-                                </div>
-                                <div class="pwa-content">
-                                    <div class="pwa-icons">
-                                        <span>🏠</span><span>⚙️</span><span>🔔</span>
-                                        <span>👤</span><span>📤</span><span>❤️</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>Progressive Web App</h3>
-                            <p>Moderna PWA aplikacija s offline funkcionalnostima i mogućnošću instalacije.</p>
-                            <div class="project-tags">
-                                <span>PWA</span>
-                                <span>Service Worker</span>
-                                <span>Manifest</span>
-                                <span>Offline</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 6 - Swiper Gallery -->
-                <a href="Swiper/index.html" class="project-card-link" data-date="2024-01" data-name="Swiper Image Gallery">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <div class="swiper-preview">
-                                <div class="swiper-header">
-                                    <div class="swiper-title">🖼️ Swiper Gallery</div>
-                                </div>
-                                <div class="swiper-content">
-                                    <div class="swiper-effects">
-                                        <span class="effect-icon">📸</span>
-                                        <span class="effect-icon">⏱️</span>
-                                        <span class="effect-icon">🎠</span>
-                                        <span class="effect-icon">🎲</span>
-                                        <span class="effect-icon">🃏</span>
-                                    </div>
-                                    <div class="swiper-demo">
-                                        <div class="demo-slide active"></div>
-                                        <div class="demo-slide"></div>
-                                        <div class="demo-slide"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>Swiper Image Gallery</h3>
-                            <p>Interaktivna galerija slika s 5 različitih efekata: osnovni, autoplay, coverflow, cube i cards.</p>
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Swiper.js</span>
-                                <span>Responsive</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 7 - NeoGears Webshop -->
-                <a href="Web-Shop/index.html" class="project-card-link" data-date="2024-03" data-name="NeoGears Webshop">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <div class="webshop-preview">
-                                <div class="webshop-header">
-                                    <div class="webshop-logo">🛒 NeoGears</div>
-                                    <div class="webshop-cart">🛍️</div>
-                                </div>
-                                <div class="webshop-content">
-                                    <div class="webshop-products">
-                                        <div class="product-item">📱</div>
-                                        <div class="product-item">💻</div>
-                                        <div class="product-item">⌚</div>
-                                        <div class="product-item">🎧</div>
-                                    </div>
-                                    <div class="webshop-features">
-                                        <span class="feature-badge">Filter</span>
-                                        <span class="feature-badge">Cart</span>
-                                        <span class="feature-badge">Search</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>NeoGears Webshop</h3>
-                            <p>Moderna e-commerce platforma za tehnološke proizvode s naprednim filter sistemom, košaricom i responzivnim dizajnom.</p>
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>E-commerce</span>
-                                <span>Responsive</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Project 8 - Vue 3 E-commerce App -->
-                <a href="Vue app/index.html" class="project-card-link" data-date="2024-06" data-name="Vue 3 E-commerce App">
-                    <div class="project-card">
-                        <div class="project-img">
-                            <div class="vue-preview">
-                                <div class="vue-header">
-                                    <div class="vue-logo">⚡ NeoGears</div>
-                                    <div class="vue-toggle">🌙</div>
-                                </div>
-                                <div class="vue-content">
-                                    <div class="vue-nav">
-                                        <div class="nav-item active">🏠</div>
-                                        <div class="nav-item">📱</div>
-                                        <div class="nav-item">🔍</div>
-                                        <div class="nav-item">🛒<span class="cart-badge">3</span></div>
-                                    </div>
-                                    <div class="vue-products">
-                                        <div class="vue-product">
-                                            <div class="product-img">📱</div>
-                                            <div class="product-info">iPhone 15</div>
-                                        </div>
-                                        <div class="vue-product">
-                                            <div class="product-img">💻</div>
-                                            <div class="product-info">MacBook Pro</div>
-                                        </div>
-                                    </div>
-                                    <div class="vue-features">
-                                        <span class="vue-badge">Vue 3</span>
-                                        <span class="vue-badge">Mobile</span>
-                                        <span class="vue-badge">Dark Mode</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-info">
-                            <h3>Vue 3 E-commerce App</h3>
-                            <p>Moderna e-commerce aplikacija s Vue 3, mobile-first dizajnom i dark mode funkcionalnosti.</p>
-                            <div class="project-tags">
-                                <span>Vue 3</span>
-                                <span>Mobile-First</span>
-                                <span>Dark Mode</span>
-                                <span>E-commerce</span>
-                            </div>
-                            <div class="btn-small">Pogledaj projekt</div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
+        <article class="work-card">
+          <div class="work-visual demo-visual" aria-hidden="true">
+            <span>DEMO</span>
+          </div>
+          <div class="work-body">
+            <span class="tag blue">Synthetic demos</span>
+            <h3>Workflow proof demos</h3>
+            <p>Quest Board, credibility review, invoice-to-KPR, and evidence-console demo pages built around fake data and explicit blocked actions.</p>
+            <span class="safe-note">Synthetic data only</span>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Moje vještine</h2>
-            <div class="divider"></div>
-
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Frontend</h3>
-                    <ul class="skill-list">
-                        <li><i class="fab fa-html5 skill-icon"></i> HTML5</li>
-                        <li><i class="fab fa-css3-alt skill-icon"></i> CSS3</li>
-                        <li><i class="fab fa-js skill-icon"></i> JavaScript</li>
-                        <li><i class="fab fa-vuejs skill-icon"></i> Vue.js</li>
-                        <li><i class="fas fa-layer-group skill-icon"></i> Bootstrap</li>
-                        <li><i class="fas fa-mobile-alt skill-icon"></i> PWA</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Alati</h3>
-                    <ul class="skill-list">
-                        <li><i class="fab fa-github skill-icon"></i> GitHub</li>
-                        <li><i class="fas fa-code skill-icon"></i> VS Code</li>
-                        <li><i class="fas fa-terminal skill-icon"></i> Command Line</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <h3>Dizajn</h3>
-                    <ul class="skill-list">
-                        <li><i class="fas fa-paint-brush skill-icon"></i> Responsive Design</li>
-                        <li><i class="fas fa-mobile-alt skill-icon"></i> Mobile First</li>
-                        <li><i class="fas fa-universal-access skill-icon"></i> Web Accessibility</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    <section class="section-band split" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="section-heading compact">
+        <p class="eyebrow">How I work</p>
+        <h2 id="capabilities-title">Useful engineering, not theater</h2>
+      </div>
+      <div class="capability-list">
+        <article>
+          <span>01</span>
+          <h3>Frontend systems</h3>
+          <p>Responsive interfaces, accessible route flows, reusable sections, and mobile-first polish for real public pages.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Automation workflows</h3>
+          <p>Business process automation, handoff states, review gates, and clear owner approvals before live action.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>AI-assisted operations</h3>
+          <p>Agent coordination, result packets, source-of-truth discipline, synthetic demos, and privacy-aware proof systems.</p>
+        </article>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">O meni</h2>
-            <div class="divider"></div>
-
-            <div class="about-content">
-                <div class="about-text">
-                    <h3 class="about-title">Web Developer s fokusom na moderne i responzivne web stranice</h3>
-
-                    <div class="about-description">
-                        <p>Ja sam web developer s fokusom na izradu modernih i responzivnih web stranica. Moja strast je stvaranje funkcionalnih i vizualno privlačnih web rješenja.</p>
-                        <p>Kroz svoje projekte nastojim kombinirati estetiku s funkcionalnosti, stvarajući web stranice koje su ne samo lijepe, već i korisne i intuitivne za korištenje.</p>
-                        <p>Kontinuirano učim nove tehnologije i pratim trendove u web developmentu kako bih svoje projekte doveo na višu razinu.</p>
-                    </div>
-
-                    <div class="about-interests">
-                        <h3>Područja interesa</h3>
-                        <div class="interests-grid">
-                            <div class="interest-item">
-                                <i class="fas fa-laptop-code"></i>
-                                <span>Web Development</span>
-                            </div>
-                            <div class="interest-item">
-                                <i class="fas fa-mobile-alt"></i>
-                                <span>Responsive Design</span>
-                            </div>
-                            <div class="interest-item">
-                                <i class="fas fa-shopping-cart"></i>
-                                <span>E-commerce</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section-band" id="archive" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <p class="eyebrow">Archive</p>
+        <h2 id="archive-title">Earlier builds and experiments</h2>
+        <p>These are kept as public development history. They are not positioned as current production case studies.</p>
+      </div>
+      <div class="archive-grid">
+        <a class="archive-card" href="Vue app/index.html">
+          <span class="archive-preview preview-vue" aria-hidden="true">Vue</span>
+          <span>Vue 3 E-commerce App</span>
+          <small>Archive / frontend experiment</small>
+        </a>
+        <a class="archive-card" href="Web-Shop/index.html">
+          <span class="archive-preview preview-shop" aria-hidden="true">Shop</span>
+          <span>NeoGears Webshop</span>
+          <small>Archive / commerce UI</small>
+        </a>
+        <a class="archive-card" href="Pwa app/index.html">
+          <span class="archive-preview preview-pwa" aria-hidden="true">PWA</span>
+          <span>Progressive Web App</span>
+          <small>Archive / app shell</small>
+        </a>
+        <a class="archive-card" href="Oblutak/index.html">
+          <img src="images/oblutak-thumb.jpg" alt="" loading="lazy">
+          <span>Ukrasni Oblutak</span>
+          <small>Archive / landing page</small>
+        </a>
+        <a class="archive-card" href="Orahovica/pporahovica.html">
+          <img src="images/orahovica-thumb.jpg" alt="" loading="lazy">
+          <span>PP Orahovica</span>
+          <small>Archive / company page</small>
+        </a>
+        <a class="archive-card" href="Kalkulator/index.html">
+          <img src="Kalkulator/mathematics-background-DMY1XT.jpg" alt="" loading="lazy">
+          <span>JavaScript Calculator</span>
+          <small>Archive / utility</small>
+        </a>
+        <a class="archive-card" href="CRUD Todo-App/index.html">
+          <span class="archive-preview preview-crud" aria-hidden="true">CRUD</span>
+          <span>CRUD Todo App</span>
+          <small>Archive / state basics</small>
+        </a>
+        <a class="archive-card" href="Swiper/index.html">
+          <span class="archive-preview preview-swiper" aria-hidden="true">Gallery</span>
+          <span>Swiper Image Gallery</span>
+          <small>Archive / interaction demo</small>
+        </a>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Kontaktirajte me</h2>
-            <div class="divider"></div>
-
-            <div class="contact-content-centered">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <p>email@example.com</p>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <p>+385 99 123 4567</p>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <p>Hrvatska</p>
-                    </div>
-                    <div class="social-links">
-                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="section-band contact-band" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Best way to reach me</h2>
+        <p>For professional context, use LinkedIn or GitHub. For AIS-related work, start from the public company site.</p>
+      </div>
+      <div class="contact-links" aria-label="Contact links">
+        <a class="contact-link" href="https://www.linkedin.com/in/mateo-berti%C4%87-127b2b1a2/" target="_blank" rel="noopener noreferrer">
+          <span>LinkedIn</span>
+          <small>Mateo Bertić</small>
+        </a>
+        <a class="contact-link" href="https://github.com/Markobrr" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <small>Markobrr</small>
+        </a>
+        <a class="contact-link" href="https://ais-tech.ai/" target="_blank" rel="noopener noreferrer">
+          <span>AIS tech</span>
+          <small>Public company site</small>
+        </a>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Mateo. Sva prava pridržana.</p>
-        </div>
-    </footer>
+  <footer class="site-footer">
+    <p>© <span data-year></span> Mateo Bertić. Built as a static GitHub Pages portfolio.</p>
+    <a href="#top">Back to top</a>
+  </footer>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /Vue%20app/
+Disallow: /Web-Shop/
+Disallow: /Pwa%20app/
+Disallow: /Oblutak/
+Disallow: /Orahovica/
+Disallow: /Kalkulator/
+Disallow: /CRUD%20Todo-App/
+Disallow: /Swiper/
+
+Sitemap: https://markobrr.github.io/sitemap.xml

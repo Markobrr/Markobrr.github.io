@@ -1,55 +1,29 @@
 <!DOCTYPE html>
-<html lang="hr">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 - Stranica nije pronađena</title>
-    <style>
-        body {
-            font-family: 'Work Sans', sans-serif;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background-color: #f5f5f5;
-            text-align: center;
-        }
-        .container {
-            max-width: 600px;
-            padding: 40px;
-            background-color: white;
-            border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        }
-        h1 {
-            color: #333;
-            margin-bottom: 20px;
-        }
-        p {
-            color: #666;
-            margin-bottom: 30px;
-        }
-        a {
-            display: inline-block;
-            padding: 10px 20px;
-            background-color: #4CAF50;
-            color: white;
-            text-decoration: none;
-            border-radius: 4px;
-            transition: background-color 0.3s;
-        }
-        a:hover {
-            background-color: #45a049;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found | Mateo Bertić</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://markobrr.github.io/404.html">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>404 - Stranica nije pronađena</h1>
-        <p>Stranica koju tražite ne postoji ili je premještena.</p>
-        <a href="/">Povratak na početnu stranicu</a>
+  <main class="hero" id="main">
+    <div class="hero-copy">
+      <p class="eyebrow">404</p>
+      <h1>Page not found.</h1>
+      <p class="hero-lead">The portfolio page you requested is not available. The main portfolio and archive links are still available from the home page.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="/">Go home</a>
+        <a class="button button-secondary" href="https://github.com/Markobrr" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
     </div>
+    <aside class="hero-panel" aria-label="Portfolio link">
+      <span class="panel-label">Mateo Bertić</span>
+      <strong>Static GitHub Pages portfolio</strong>
+      <p>Root page, selected work, archive projects, and professional contact links are available from the home page.</p>
+    </aside>
+  </main>
 </body>
 </html>
