@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Synthetic market-data QA report showing latency, stale-record, quote completeness and crossed-quote checks.">
+  <title>Market Data QA Readout | Mateo Bertić</title>
+  <style>
+    :root{color-scheme:light;--ink:#17212b;--muted:#526170;--line:#d8e0e8;--blue:#155eef;--pale:#f3f7fb;--amber:#9a4c00;--amber-bg:#fff4e5;--green:#17663a}
+    *{box-sizing:border-box}body{margin:0;background:#f6f8fb;color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:980px;margin:32px auto;padding:0 20px 44px}.sheet{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 28px rgba(23,33,43,.06);overflow:hidden}
+    header{padding:32px 36px 26px;border-bottom:1px solid var(--line)}.eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}h1{font-size:clamp(2rem,4vw,2.8rem);line-height:1.12;margin:9px 0 12px;letter-spacing:-.03em}.lede{max-width:720px;color:var(--muted);margin:0}
+    .badge{display:inline-flex;align-items:center;margin-top:18px;border:1px solid #e8ba72;border-radius:999px;padding:5px 11px;background:var(--amber-bg);color:var(--amber);font-size:.82rem;font-weight:750}
+    section{padding:26px 36px;border-bottom:1px solid var(--line)}h2{font-size:1.15rem;line-height:1.3;margin:0 0 14px}p{margin:0 0 10px}.muted{color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stat{padding:15px;border:1px solid var(--line);border-radius:10px;background:#fff}.stat strong{display:block;font-size:1.55rem;line-height:1.2}.stat span{display:block;color:var(--muted);font-size:.83rem;margin-top:5px}
+    .findings{display:grid;gap:10px}.finding{padding:14px 16px;border:1px solid var(--line);border-radius:10px}.finding strong{display:block;margin-bottom:3px}.warn{border-left:4px solid #d97706}.ok{border-left:4px solid #198754}
+    table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.8rem;color:var(--muted);font-weight:750;background:var(--pale)}td.num,th.num{text-align:right}td:first-child{font-weight:650}
+    .columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{padding:16px;border:1px solid var(--line);border-radius:10px}.panel h3{margin:0 0 8px;font-size:1rem}.panel ul{margin:8px 0 0;padding-left:20px}.panel li{margin:5px 0}
+    footer{padding:20px 36px;background:var(--pale);color:var(--muted);font-size:.88rem}a{color:var(--blue)}.back{display:inline-block;margin-bottom:16px;text-decoration:none}
+    @media(max-width:720px){main{margin:12px auto;padding:0 10px 24px}.sheet{border-radius:12px}header,section,footer{padding:22px 18px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.columns{grid-template-columns:1fr}.table-wrap{overflow-x:auto}table{min-width:650px}}
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="https://markobrr.github.io/">← Back to portfolio</a>
+  <article class="sheet">
+    <header>
+      <div class="eyebrow">Paper-only data quality check</div>
+      <h1>Market Data QA Readout</h1>
+      <p class="lede">A concise example of checking timestamped feed samples for latency, stale records, quote completeness and basic price plausibility.</p>
+      <span class="badge">Synthetic demonstration only · not client work</span>
+    </header>
+    <section aria-labelledby="scope">
+      <h2 id="scope">Sample scope</h2>
+      <div class="stats">
+        <div class="stat"><strong>6</strong><span>synthetic records reviewed</span></div>
+        <div class="stat"><strong>2</strong><span>synthetic feed labels</span></div>
+        <div class="stat"><strong>1,000 ms</strong><span>illustrative stale threshold</span></div>
+        <div class="stat"><strong>0</strong><span>timestamp parse errors</span></div>
+      </div>
+      <p class="muted" style="margin-top:14px">Latency is calculated as receive time minus source time. This threshold is a demo input, not a provider recommendation.</p>
+    </section>
+    <section aria-labelledby="findings">
+      <h2 id="findings">Findings</h2>
+      <div class="findings">
+        <div class="finding warn"><strong>One stale market-feed record</strong><span>Event SYN-103 arrived 1,550 ms after its source timestamp, exceeding the selected 1,000 ms threshold.</span></div>
+        <div class="finding warn"><strong>One crossed quote</strong><span>For SYN-103, the sample bid is 0.56 and ask is 0.55. The bid is above the ask.</span></div>
+        <div class="finding warn"><strong>One incomplete quote</strong><span>Event SYN-105 has a bid value but no ask value.</span></div>
+        <div class="finding ok"><strong>Timestamp and ordering checks are clean in this sample</strong><span>All six timestamps parse; no duplicate event IDs or out-of-order source timestamps were detected.</span></div>
+      </div>
+    </section>
+    <section aria-labelledby="latency">
+      <h2 id="latency">Latency by feed</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Feed</th><th class="num">Records</th><th class="num">Median</th><th class="num">p95</th><th class="num">Maximum</th><th class="num">Stale</th></tr></thead>
+        <tbody>
+          <tr><td>Synthetic public market feed</td><td class="num">5</td><td class="num">250 ms</td><td class="num">1,436 ms</td><td class="num">1,550 ms</td><td class="num">1</td></tr>
+          <tr><td>Synthetic signal feed</td><td class="num">1</td><td class="num">140 ms</td><td class="num">140 ms</td><td class="num">140 ms</td><td class="num">0</td></tr>
+        </tbody>
+      </table></div>
+      <p class="muted" style="margin-top:12px">The signal-feed row count is one, so its p95 is that single observation and should not be read as a stable distribution estimate.</p>
+    </section>
+    <section aria-labelledby="delivery">
+      <h2 id="delivery">What a scoped review can deliver</h2>
+      <div class="columns">
+        <div class="panel"><h3>Included in this sample</h3><ul><li>Record-level findings in HTML</li><li>Machine-readable JSON summary</li><li>CSV latency and status rows</li><li>Explicit thresholds and sample limitations</li></ul></div>
+        <div class="panel"><h3>Before a client review</h3><ul><li>Use only data the client is authorized to share</li><li>Agree field meanings, event mapping and time tolerances</li><li>Confirm expected cadence if gap detection is required</li><li>Keep checks paper-only with no live orders or credentials</li></ul></div>
+      </div>
+    </section>
+    <footer>
+      All records and feed names on this page are invented. The output does not assess a real provider, production system, trading strategy, account balance or profitability. Review the <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample_feed.jsonl">synthetic input</a>, <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample-audit-report.md">written findings</a>, <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample-report.json">JSON output</a> and <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample-latency.csv">CSV output</a>.
+    </footer>
+  </article>
+</main>
+</body>
+</html>
