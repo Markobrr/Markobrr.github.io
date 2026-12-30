@@ -463,12 +463,6 @@ h3 {
   height: 100%;
 }
 
-.ais-visual {
-  background:
-    linear-gradient(rgba(15, 107, 99, 0.82), rgba(15, 107, 99, 0.72)),
-    url("images/portfolio-system-map.png") center/cover;
-}
-
 .data-visual {
   background: linear-gradient(135deg, var(--blue), #20385e);
 }
@@ -522,6 +516,50 @@ h3 {
 .services-grid p,
 .capability-list p {
   color: var(--muted);
+}
+
+.sample-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 4px 0 10px;
+}
+
+.sample-results div {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #f7faf8;
+}
+
+.sample-results dt {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 750;
+}
+
+.sample-results dd {
+  margin: 4px 0 0;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+}
+
+.work-body .sample-note {
+  margin: 0 0 16px;
+  font-size: 0.86rem;
+}
+
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: auto;
+}
+
+.work-links .text-link {
+  margin-top: 0;
 }
 
 .work-card.compact p {
@@ -582,15 +620,47 @@ h3 {
 }
 
 .services-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .services-grid article {
-  min-height: 190px;
+  min-height: 258px;
 }
 
 .services-grid h3 {
   color: var(--accent-strong);
+}
+
+.service-tier {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.service-price {
+  margin-bottom: 10px;
+  color: var(--ink);
+  font-size: 1.65rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.service-limit {
+  margin-top: 16px;
+  margin-bottom: 0;
+  color: var(--accent-strong);
+  font-size: 0.9rem;
+  font-weight: 750;
+}
+
+.service-disclosure {
+  max-width: 760px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
 }
 
 .split {
@@ -824,6 +894,10 @@ h3 {
   }
 
   .work-card.compact {
+    grid-template-columns: 1fr;
+  }
+
+  .sample-results {
     grid-template-columns: 1fr;
   }
 
