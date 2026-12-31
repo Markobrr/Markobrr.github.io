@@ -16,8 +16,9 @@
     .findings{display:grid;gap:10px}.finding{padding:14px 16px;border:1px solid var(--line);border-radius:10px}.finding strong{display:block;margin-bottom:3px}.warn{border-left:4px solid #d97706}.ok{border-left:4px solid #198754}
     table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.8rem;color:var(--muted);font-weight:750;background:var(--pale)}td.num,th.num{text-align:right}td:first-child{font-weight:650}
     .columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{padding:16px;border:1px solid var(--line);border-radius:10px}.panel h3{margin:0 0 8px;font-size:1rem}.panel ul{margin:8px 0 0;padding-left:20px}.panel li{margin:5px 0}
+    .cta{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 36px;background:var(--pale)}.cta p{margin:4px 0 0;color:var(--muted)}.cta-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:750;white-space:nowrap}.cta-link:hover{background:#1049c7}.cta-link:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     footer{padding:20px 36px;background:var(--pale);color:var(--muted);font-size:.88rem}a{color:var(--blue)}.back{display:inline-block;margin-bottom:16px;text-decoration:none}
-    @media(max-width:720px){main{margin:12px auto;padding:0 10px 24px}.sheet{border-radius:12px}header,section,footer{padding:22px 18px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.columns{grid-template-columns:1fr}.table-wrap{overflow-x:auto}table{min-width:650px}}
+    @media(max-width:720px){main{margin:12px auto;padding:0 10px 24px}.sheet{border-radius:12px}header,section,footer,.cta{padding:22px 18px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.columns{grid-template-columns:1fr}.table-wrap{overflow-x:auto}table{min-width:650px}.cta{align-items:flex-start;flex-direction:column}.cta-link{width:100%;white-space:normal}}
   </style>
 </head>
 <body>
@@ -66,6 +67,13 @@
         <div class="panel"><h3>Included in this sample</h3><ul><li>Record-level findings in HTML</li><li>Machine-readable JSON summary</li><li>CSV latency and status rows</li><li>Explicit thresholds and sample limitations</li></ul></div>
         <div class="panel"><h3>Before a client review</h3><ul><li>Use only data the client is authorized to share</li><li>Agree field meanings, event mapping and time tolerances</li><li>Confirm expected cadence if gap detection is required</li><li>Keep checks paper-only with no live orders or credentials</li></ul></div>
       </div>
+    </section>
+    <section class="cta" aria-labelledby="next-step">
+      <div>
+        <h2 id="next-step">Need a similar review?</h2>
+        <p>Share an authorized sample and agree the fields, tolerances and scope before work starts.</p>
+      </div>
+      <a class="cta-link" href="https://www.fiverr.com/mateoberti248/build-a-python-data-pipeline-and-validate-your-api-data" target="_blank" rel="noopener noreferrer">View the paid QA service</a>
     </section>
     <footer>
       All records and feed names on this page are invented. The output does not assess a real provider, production system, trading strategy, account balance or profitability. Review the <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample_feed.jsonl">synthetic input</a>, <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample-audit-report.md">written findings</a>, <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample-report.json">JSON output</a> and <a href="https://github.com/Markobrr/market-data-qa-demo/blob/main/sample-latency.csv">CSV output</a>.

@@ -4,7 +4,7 @@ Static portfolio for [markobrr.github.io](https://markobrr.github.io/), focused 
 
 ## Selected work
 
-- A self-initiated Python QA demo using synthetic records: [source and findings](https://github.com/Markobrr/market-data-qa-demo)
+- A self-initiated Python QA demo using synthetic records: [rendered readout](https://markobrr.github.io/market-data-qa-readout.html) and [source and findings](https://github.com/Markobrr/market-data-qa-demo)
 - Collaborative contribution to the [Apolon Plovila e-commerce platform](https://www.apolon-plovila.com/), including database migration, catalogue work, UI design and admin controls
 - Current [Fiverr service listing](https://www.fiverr.com/mateoberti248/build-a-python-data-pipeline-and-validate-your-api-data)
 
