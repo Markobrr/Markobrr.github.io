@@ -117,10 +117,10 @@
             <p>A small Python validator checks timestamp parsing, source-to-receipt delay, stale rows, missing quotes and crossed bid or ask values. A second example compares two invented feeds by event ID and reports mismatches. There is no live market connection, client data, trading activity or profitability claim.</p>
             <dl class="sample-results" aria-label="Results from the synthetic six-record sample">
               <div><dt>Records</dt><dd>6 synthetic</dd></div>
-              <div><dt>Median delay</dt><dd>225 ms</dd></div>
-              <div><dt>P95 delay</dt><dd>1,407.5 ms</dd></div>
+              <div><dt>All-record median delay</dt><dd>225 ms</dd></div>
+              <div><dt>All-record P95 delay</dt><dd>1,407.5 ms</dd></div>
             </dl>
-            <p class="sample-note">The sample deliberately contains one stale record, one incomplete quote and one crossed quote. These figures describe only invented records.</p>
+            <p class="sample-note">The summary aggregates all six invented records across both feeds; the detailed readout also shows per-feed metrics. The sample deliberately contains one stale record, one incomplete quote and one crossed quote.</p>
             <div class="work-links">
               <a class="text-link" href="https://markobrr.github.io/market-data-qa-readout.html" target="_blank" rel="noopener noreferrer">View the HTML QA readout</a>
               <a class="text-link" href="https://github.com/Markobrr/market-data-qa-demo" target="_blank" rel="noopener noreferrer">View reproducible code</a>
